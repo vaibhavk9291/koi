@@ -157,17 +157,17 @@ function AboutDoctor() {
   return (
     <section className="section-y" style={{ background: "var(--cream)" }}>
       <div className="container-x grid lg:grid-cols-12 gap-12 lg:gap-20 items-center">
-        <Reveal>
-          <div className="lg:col-span-5 relative">
+        <div className="lg:col-span-5 relative">
+          <Reveal>
             <img src={doctor.src} alt="Dr. Tanya Reynolds" className="w-full aspect-[4/5] object-cover rounded-sm" loading="lazy" />
             <svg className="absolute -bottom-6 -right-4 w-24 h-24 text-sage opacity-70" viewBox="0 0 100 100" fill="none">
               <path d="M50 10 Q70 30 60 50 Q50 70 30 60 Q10 50 20 30 Q30 10 50 10Z" stroke="currentColor" strokeWidth="0.5" fill="currentColor" fillOpacity="0.1" />
               <path d="M50 10 Q50 50 50 90" stroke="currentColor" strokeWidth="0.5" />
             </svg>
-          </div>
-        </Reveal>
-        <Reveal delay={0.1}>
-          <div className="lg:col-span-7">
+          </Reveal>
+        </div>
+        <div className="lg:col-span-7">
+          <Reveal delay={0.1}>
             <div className="eyebrow mb-5">Meet Your Doctor</div>
             <h2 className="mb-7">Healing Beyond Pain</h2>
             <blockquote className="accent-italic text-2xl text-sage-dark border-l-2 border-gold pl-6 mb-7 leading-snug">
@@ -184,8 +184,8 @@ function AboutDoctor() {
               <div className="px-5 py-2 rounded-full bg-terracotta-light text-charcoal text-sm tracking-wide">2,000+ Patients Helped</div>
             </div>
             <Link href="/about" className="text-link">Dr. Reynolds' Story →</Link>
-          </div>
-        </Reveal>
+          </Reveal>
+        </div>
       </div>
     </section>
   );
